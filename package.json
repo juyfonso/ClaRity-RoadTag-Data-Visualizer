@@ -17,7 +17,7 @@
     "db:seed": "tsx prisma/seed.ts"
   },
   "dependencies": {
-    "@maptiler/sdk": "^3.0.1",
+    "@maptiler/sdk": "^4.0.2",
     "@prisma/client": "^6.1.0",
     "bcryptjs": "^2.4.3",
     "cloudinary": "^2.8.0",
